@@ -1,0 +1,12 @@
+Atlas reference 01: trail marker 17.
+Atlas reference 02: trail marker 34.
+Atlas reference 03: trail marker 51.
+Atlas reference 04: trail marker 68.
+Atlas reference 05: trail marker 85.
+Atlas reference 06: trail marker 102.
+Atlas reference 07: trail marker 119.
+Atlas reference 08: trail marker 136.
+Atlas reference 09: trail marker 153.
+Atlas reference 10: trail marker 170.
+Atlas reference 11: trail marker 187.
+Atlas reference 12: trail marker 204.
